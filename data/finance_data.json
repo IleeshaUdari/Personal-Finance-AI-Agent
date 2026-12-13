@@ -1,0 +1,415 @@
+{
+  "users": {
+    "1": {
+      "name": "Amal",
+      "monthly_income": 100000,
+      "savings_goal": 20000
+    },
+    "2": {
+      "name": "Nimal",
+      "monthly_income": 150000,
+      "savings_goal": 30000
+    },
+    "3": {
+      "name": "Kasun",
+      "monthly_income": 85000,
+      "savings_goal": 15000
+    },
+    "4": {
+      "name": "Sahan",
+      "monthly_income": 120000,
+      "savings_goal": 25000
+    },
+    "5": {
+      "name": "Tharindu",
+      "monthly_income": 180000,
+      "savings_goal": 40000
+    },
+    "6": {
+      "name": "Dilan",
+      "monthly_income": 95000,
+      "savings_goal": 18000
+    },
+    "7": {
+      "name": "Kavindu",
+      "monthly_income": 135000,
+      "savings_goal": 28000
+    },
+    "8": {
+      "name": "Ravindu",
+      "monthly_income": 200000,
+      "savings_goal": 50000
+    }
+  },
+  "transactions": {
+    "1": [
+      {
+        "description": "Food",
+        "category": "Food",
+        "amount": 15000
+      },
+      {
+        "description": "Train and Bus",
+        "category": "Transport",
+        "amount": 8000
+      },
+      {
+        "description": "Internet Bill",
+        "category": "Bills",
+        "amount": 5000
+      },
+      {
+        "description": "Phone Bill",
+        "category": "Bills",
+        "amount": 3000
+      },
+      {
+        "description": "Clothes",
+        "category": "Shopping",
+        "amount": 12000
+      },
+      {
+        "description": "Entertainment",
+        "category": "Entertainment",
+        "amount": 5000
+      }
+    ],
+    "2": [
+      {
+        "description": "Food",
+        "category": "Food",
+        "amount": 20000
+      },
+      {
+        "description": "Fuel",
+        "category": "Transport",
+        "amount": 15000
+      },
+      {
+        "description": "Electricity Bill",
+        "category": "Bills",
+        "amount": 8000
+      },
+      {
+        "description": "Shopping",
+        "category": "Shopping",
+        "amount": 10000
+      },
+      {
+        "description": "Dining Out",
+        "category": "Food",
+        "amount": 7000
+      }
+    ],
+    "3": [
+      {
+        "description": "Groceries",
+        "category": "Food",
+        "amount": 12000
+      },
+      {
+        "description": "Bus Fare",
+        "category": "Transport",
+        "amount": 6000
+      },
+      {
+        "description": "Water Bill",
+        "category": "Bills",
+        "amount": 2500
+      },
+      {
+        "description": "Mobile Bill",
+        "category": "Bills",
+        "amount": 2000
+      },
+      {
+        "description": "Shoes",
+        "category": "Shopping",
+        "amount": 7500
+      },
+      {
+        "description": "Movies",
+        "category": "Entertainment",
+        "amount": 3000
+      }
+    ],
+    "4": [
+      {
+        "description": "Food",
+        "category": "Food",
+        "amount": 18000
+      },
+      {
+        "description": "Fuel",
+        "category": "Transport",
+        "amount": 12000
+      },
+      {
+        "description": "Electricity Bill",
+        "category": "Bills",
+        "amount": 6000
+      },
+      {
+        "description": "Internet Bill",
+        "category": "Bills",
+        "amount": 4500
+      },
+      {
+        "description": "Clothes",
+        "category": "Shopping",
+        "amount": 9000
+      },
+      {
+        "description": "Gaming",
+        "category": "Entertainment",
+        "amount": 5000
+      }
+    ],
+    "5": [
+      {
+        "description": "Groceries",
+        "category": "Food",
+        "amount": 16000
+      },
+      {
+        "description": "Train Fare",
+        "category": "Transport",
+        "amount": 5000
+      },
+      {
+        "description": "Phone Bill",
+        "category": "Bills",
+        "amount": 2500
+      },
+      {
+        "description": "Internet Bill",
+        "category": "Bills",
+        "amount": 4000
+      },
+      {
+        "description": "Books",
+        "category": "Shopping",
+        "amount": 6000
+      },
+      {
+        "description": "Restaurant",
+        "category": "Food",
+        "amount": 8000
+      }
+    ],
+    "6": [
+      {
+        "description": "Food",
+        "category": "Food",
+        "amount": 14000
+      },
+      {
+        "description": "Fuel",
+        "category": "Transport",
+        "amount": 10000
+      },
+      {
+        "description": "Water Bill",
+        "category": "Bills",
+        "amount": 2000
+      },
+      {
+        "description": "Electricity Bill",
+        "category": "Bills",
+        "amount": 5500
+      },
+      {
+        "description": "Clothes",
+        "category": "Shopping",
+        "amount": 8500
+      },
+      {
+        "description": "Cinema",
+        "category": "Entertainment",
+        "amount": 3500
+      }
+    ],
+    "7": [
+      {
+        "description": "Groceries",
+        "category": "Food",
+        "amount": 22000
+      },
+      {
+        "description": "Bus and Train",
+        "category": "Transport",
+        "amount": 7000
+      },
+      {
+        "description": "Internet Bill",
+        "category": "Bills",
+        "amount": 5000
+      },
+      {
+        "description": "Phone Bill",
+        "category": "Bills",
+        "amount": 3000
+      },
+      {
+        "description": "Electronics",
+        "category": "Shopping",
+        "amount": 15000
+      },
+      {
+        "description": "Entertainment",
+        "category": "Entertainment",
+        "amount": 6000
+      }
+    ],
+    "8": [
+      {
+        "description": "Food",
+        "category": "Food",
+        "amount": 25000
+      },
+      {
+        "description": "Fuel",
+        "category": "Transport",
+        "amount": 18000
+      },
+      {
+        "description": "Electricity Bill",
+        "category": "Bills",
+        "amount": 9000
+      },
+      {
+        "description": "Internet Bill",
+        "category": "Bills",
+        "amount": 6000
+      },
+      {
+        "description": "Shopping",
+        "category": "Shopping",
+        "amount": 20000
+      },
+      {
+        "description": "Travel",
+        "category": "Entertainment",
+        "amount": 10000
+      }
+    ]
+  },
+  "recurring_expenses": {
+    "1": [
+      {
+        "name": "Internet",
+        "amount": 5000
+      },
+      {
+        "name": "Phone",
+        "amount": 3000
+      },
+      {
+        "name": "Rent",
+        "amount": 20000
+      }
+    ],
+    "2": [
+      {
+        "name": "Rent",
+        "amount": 30000
+      },
+      {
+        "name": "Internet",
+        "amount": 5000
+      }
+    ],
+    "3": [
+      {
+        "name": "Rent",
+        "amount": 18000
+      },
+      {
+        "name": "Internet",
+        "amount": 4500
+      },
+      {
+        "name": "Phone",
+        "amount": 2500
+      }
+    ],
+    "4": [
+      {
+        "name": "Rent",
+        "amount": 25000
+      },
+      {
+        "name": "Internet",
+        "amount": 5000
+      },
+      {
+        "name": "Phone",
+        "amount": 3000
+      }
+    ],
+    "5": [
+      {
+        "name": "Rent",
+        "amount": 35000
+      },
+      {
+        "name": "Internet",
+        "amount": 6000
+      },
+      {
+        "name": "Phone",
+        "amount": 3500
+      }
+    ],
+    "6": [
+      {
+        "name": "Rent",
+        "amount": 22000
+      },
+      {
+        "name": "Internet",
+        "amount": 4500
+      },
+      {
+        "name": "Phone",
+        "amount": 2500
+      }
+    ],
+    "7": [
+      {
+        "name": "Rent",
+        "amount": 28000
+      },
+      {
+        "name": "Internet",
+        "amount": 5500
+      },
+      {
+        "name": "Phone",
+        "amount": 3000
+      },
+      {
+        "name": "Gym",
+        "amount": 4000
+      }
+    ],
+    "8": [
+      {
+        "name": "Rent",
+        "amount": 40000
+      },
+      {
+        "name": "Internet",
+        "amount": 6000
+      },
+      {
+        "name": "Phone",
+        "amount": 3500
+      },
+      {
+        "name": "Streaming",
+        "amount": 2500
+      }
+    ]
+  }
+}
